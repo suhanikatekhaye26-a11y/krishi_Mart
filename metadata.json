@@ -1,0 +1,6 @@
+{
+  "name": "KisanDirect",
+  "description": "Direct Market Access for Farmers - Connecting Farmers and Consumers with AI Pricing, Smart Pre-Booking, AI Quality Check & Shared Transport",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
